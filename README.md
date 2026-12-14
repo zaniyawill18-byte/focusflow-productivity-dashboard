@@ -26,13 +26,8 @@ FocusFlow is a student productivity project that combines task priorities, a foc
 ## Run the project on Windows
 
 1. Download or clone this repository.
-2. Open the repository in Visual Studio Code.
-3. Open the terminal and enter the project folder:
-
-```powershell
-cd FocusFlow_Productivity_Dashboard
-```
-
+2. Open the repository folder in Visual Studio Code.
+3. Open the terminal in Visual Studio Code.
 4. Create a virtual environment:
 
 ```powershell
